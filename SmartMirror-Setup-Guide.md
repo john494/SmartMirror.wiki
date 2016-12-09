@@ -7,6 +7,7 @@
 5. Piece of 1-way glass (cut to the size of your television)
 6. HDMI cable
 7. The SmartMirror application (PUT THE DOWNLOAD LINK HERE!!!).
+8. Web server space.
 
 ##Preparing the Raspberry Pi
 
@@ -14,4 +15,13 @@
     * Download NOOBS from [here](https://www.raspberrypi.org/downloads/)
     * Write the image file to an SD card.  See how to do this for [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md), [MAC OS](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md), or [Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 
+
+##Preparing the web server
+
+1. Either purchase server space from an online retailer or setup your own web server
+     * To setup the server go to 'apache web server's webpage and follow there installation guide
+     * If technical skills are in doubt then please buy server space.
+2. Download the server files here ..... (github?)
+3. Add all these files to the root directory of the web server
+4. Use the http url to the web server root in the login screen in the phone app
 
