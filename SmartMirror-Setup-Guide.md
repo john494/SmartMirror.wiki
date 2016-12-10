@@ -13,6 +13,7 @@
 
 * Plug one end of the HDMI cable into the pi and the other end into the HDMI-CEC enabled TV.
 * Plug the included SD card into the slot on the bottom of the raspberry pi, see image.
+* Plug in the included wifi adapter.
 
 <img src="http://core0.staticworld.net/images/article/2014/08/raspberry-pi-b-microsd-photo-100409820-orig.jpg" width="300">
 
@@ -21,8 +22,8 @@
 * Now in order for the pi to be able to turn the TV on and off you will need to install libcec:
     * Open up a terminal window and type the following
 ```sh
-apt-get update
-apt-get install cmake liblockdev1-dev libudev-dev libxrandr-dev python-dev swig
+sudo apt-get update
+sudo apt-get install cmake liblockdev1-dev libudev-dev libxrandr-dev python-dev swig git
 cd
 git clone https://github.com/Pulse-Eight/platform.git
 mkdir platform/build
@@ -40,6 +41,24 @@ sudo make install
 sudo ldconfig
 ```
 
+* Now you are ready to wire the sensor to the GPIO pins
+    * Take 3 GPIO jumper wires and plug them into the motion sensor.
+        * Plug the red one into the VCC slot
+        * Plug the yellow one into the OUT slot                                                                                            
+        * Plug the green one into the GND slot
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/51kc6K4e4mL._SY355_.jpg" width="400"> 
+
+* As per the wiring diagram below (you can ignore the LED, resistor, and breadboard)
+    * Plug the red wire into pin 2
+    * Plug the yellow wire into pin 11
+    * Plug the green wire into pin 6
+
+<img src="https://301o583r8shhildde3s0vcnh-wpengine.netdna-ssl.com/wp-content/uploads/2015/04/PIRconn1.jpg" width="300"> 
+<img src="https://301o583r8shhildde3s0vcnh-wpengine.netdna-ssl.com/wp-content/uploads/2015/04/Raspberry-Pi-GPIO-compressed.jpg" width="500"> 
+
+And that is it for setting up the raspberry pi!
+
 ##Preparing the web server
 
 1. Either purchase server space from an online retailer or setup your own web server
@@ -48,4 +67,8 @@ sudo ldconfig
 2. Download the server files here ..... (github?)
 3. Add all these files to the root directory of the web server
 4. Use the http url to the web server root in the login screen in the phone app
+
+## App Installation
+* We need to host the mirror executable, and apk for the android app? (github?)
+* Also the code to run the sensor needs to be run for that to work. Create python executable or just run the code? 
 
