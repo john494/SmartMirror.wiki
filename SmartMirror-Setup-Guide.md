@@ -70,7 +70,7 @@ And that is it for setting up the raspberry pi!
 1. Either purchase server space from an online retailer or setup your own web server
      * To setup the server go to 'apache web server's web page and follow their installation guide
      * If technical skills are in doubt then please buy server space.
-2. Download the server files here ..... (github?)
+2. Download the server files [here] (https://github.com/john494/SmartMirror/tree/master/shittyServerWebPage)
 3. Add all these files to the root directory of the web server
 4. Use the http url to the web server root in the login screen in the phone app
 
@@ -79,4 +79,3 @@ And that is it for setting up the raspberry pi!
 
 * This step is super simple; just open this document on your Android smartphone or tablet and [click here](https://github.com/john494/SmartMirror/tree/master/appApk) to download the android apk for your device. Once the installation completes, open the app, and sign into the various services (Twitter, Google, etc.). Be sure to select a theme and supply any relevant input to personalize your SmartMirror just the way you like.  If for some reason a stock you inputted doesn’t work, please check to ensure the correct stock is typed in.
 * At this point, your SmartMirror should be ready to use! If you have any questions, or for troubleshooting, please feel free to contact the SmartMirror team through our GitHub page.
-
