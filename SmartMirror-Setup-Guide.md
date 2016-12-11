@@ -73,12 +73,9 @@ And that is it for setting up the raspberry pi!
 3. Add all these files to the root directory of the web server
 4. Use the http url to the web server root in the login screen in the phone app
 
-## App Installation
-* We need to host the mirror executable, and apk for the android app? (github?)
-* Also the code to run the sensor needs to be run for that to work. Create python executable or just run the code? 
 
 ##Install the Companion App
 
-* This step is super simple; just open this document on your Android smartphone or tablet and <put link here> to download the SmartMirror companion app. Once the installation completes, open the app, and sign into the various services (Twitter, Google, etc.). Be sure to select a theme and supply any relevant input to personalize your SmartMirror just the way you like.  If for some reason a stock you inputted doesn’t work, please check to ensure the correct stock is typed in.
+* This step is super simple; just open this document on your Android smartphone or tablet and [download here](https://github.com/john494/SmartMirror/tree/master/appApk) to download the SmartMirror companion app. Once the installation completes, open the app, and sign into the various services (Twitter, Google, etc.). Be sure to select a theme and supply any relevant input to personalize your SmartMirror just the way you like.  If for some reason a stock you inputted doesn’t work, please check to ensure the correct stock is typed in.
 * At this point, your SmartMirror should be ready to use! If you have any questions, or for troubleshooting, please feel free to contact the SmartMirror team through our GitHub page.
 
