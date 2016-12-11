@@ -7,7 +7,8 @@
 5. Piece of 1-way glass (cut to the size of your television)
 6. HDMI cable
 7. The SmartMirror application (PUT THE DOWNLOAD LINK HERE!!!).
-8. Web server space.
+8. The SmartMirror [APK](https://github.com/john494/SmartMirror/tree/master/appApk)
+9. Web server space.
 
 ##Preparing the Raspberry Pi
 
