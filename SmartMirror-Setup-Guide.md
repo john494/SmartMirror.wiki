@@ -68,6 +68,7 @@ And that is it for setting up the raspberry pi!
 ##Running the Application
 1. Download the executable directory from above
 2. From file explorer, open file called 'smartmirror' within 'smartmirror-linux-arm7l' directory
+3. Run the install script [HERE](https://github.com/john494/SmartMirror/blob/master/sbin/install_mirror.sh)
 
 ##Preparing the web server
 
