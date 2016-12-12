@@ -67,8 +67,8 @@ And that is it for setting up the raspberry pi!
 
 ##Preparing the Application
 1. Download [THIS](https://github.com/john494/SmartMirror/tree/master/sbin/smartmirror-linux-armv7l) executable directory from above
-2. Download [THIS](https://github.com/john494/SmartMirror/tree/master/sbin/piPower) Directory and it's contents and put it in '/usr/local/sbin/' directory
-3. Add the following to '/etc/rc.local' file
+2. Download [THIS](https://github.com/john494/SmartMirror/tree/master/sbin/piPower) Directory and it's contents to the '/usr/local/sbin/' directory
+3. Add the following to '/etc/rc.local' file right before 'exit 0'
 ```sh
 python /usr/local/sbin/PiPower/pir.py
 ```
