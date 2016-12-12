@@ -6,7 +6,7 @@
 4. GPIO jumper wires, which can be found at https://www.adafruit.com/products/1949 
 5. Piece of 1-way glass (cut to the size of your television)
 6. HDMI cable
-7. The SmartMirror application [EXECUTABLE](https://github.com/john494/SmartMirror/tree/master/sbin/smartmirror-linux-armv7l)
+7. The SmartMirror application contents [HERE](https://github.com/john494/SmartMirror/tree/master/sbin/smartmirror-linux-armv7l)
 8. The SmartMirror Mobile [APK](https://github.com/john494/SmartMirror/tree/master/appApk)
 9. Web server space.
 
