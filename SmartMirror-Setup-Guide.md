@@ -4,7 +4,7 @@
 2. Raspberry Pi computer, [model 2](https://www.adafruit.com/products/2380) or [model 3](https://www.adafruit.com/products/3058) will work well here.
 3. Raspberry Pi motion sensor module (check out this one on [Amazon](https://www.amazon.com/dp/B00M1H7KBW/ref=asc_df_B00M1H7KBW4658951?smid=A1FGA0O3ZR5NRK&tag=shopz0d-20&ascsubtag=shopzilla_mp_1214-20;14813168609710505000010080301008005&linkCode=df0&creative=395105&creativeASIN=B00M1H7KBW))
 4. GPIO jumper wires, which can be found at https://www.adafruit.com/products/1949 
-5. Piece of 1-way glass (cut to the size of your television)
+5. Piece of 1-way glass (cut to the size of your television) can be ordered from [here](http://www.twowaymirrors.com/)
 6. HDMI cable
 7. The SmartMirror application contents [HERE](https://github.com/john494/SmartMirror/tree/master/sbin/smartmirror-linux-armv7l)
 8. The SmartMirror Mobile [APK](https://github.com/john494/SmartMirror/tree/master/appApk)
