@@ -70,7 +70,7 @@ And that is it for setting up the raspberry pi!
 2. Download [THIS](https://github.com/john494/SmartMirror/tree/master/sbin/piPower) Directory and it's contents to the '/usr/local/sbin/' directory
 3. Add the following to '/etc/rc.local' file right before 'exit 0'
 ```sh
-python /usr/local/sbin/PiPower/pir.py
+python /usr/local/sbin/PiPower/pir.py &
 ```
 
 ##Running the Application
