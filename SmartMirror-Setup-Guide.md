@@ -65,10 +65,16 @@ And that is it for setting up the raspberry pi!
 * Now that the hard part is out of the way, let’s set up your HDMI-CEC-ready television. For now, unplug your Raspberry Pi if you haven’t already, and set it to the side. How you go about attaching your sheet of 1-way glass is up to you, and how you go about it will probably depend on the TV you chose (taking into account the bezel size, etc.). You could use an [adhesive] (http://tinyurl.com/jjleo9t). Alternatively (and we would recommend) building a frame that holds your TV/glass in position. This method lends itself to easier disassembly down the road, should the need to do so arise. Note that, regardless of which method you choose, you have to account for the motion sensor module.
 * Now that you have your glass mounted in front of your TV, all that’s left to do is to plug the Raspberry Pi back into the television via the HDMI cable, boot up the Pi, and run the app. Position your SmartMirror in whatever room/position you like, and you’re good to go!
 
+##Preparing the Application
+1. Download [THIS](https://github.com/john494/SmartMirror/tree/master/sbin/smartmirror-linux-armv7l) executable directory from above
+2. Download [THIS](https://github.com/john494/SmartMirror/tree/master/sbin/piPower) Directory and it's contents and put it in '/usr/local/sbin/' directory
+3. Add the following to '/etc/rc.local' file
+```sh
+python /usr/local/sbin/PiPower/pir.py
+```
+
 ##Running the Application
-1. Download the executable directory from above
-2. From file explorer, open file called 'smartmirror' within 'smartmirror-linux-arm7l' directory
-3. Run the install script [HERE](https://github.com/john494/SmartMirror/blob/master/sbin/install_mirror.sh)
+1. From file explorer, open file called 'smartmirror' within 'smartmirror-linux-arm7l' directory
 
 ##Preparing the web server
 
